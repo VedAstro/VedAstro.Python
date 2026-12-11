@@ -1,9 +1,7 @@
-<p align="center">
-  <img src="docs/banner.png" alt="VedAstro - Vedic Astrology Engine for Python" width="100%"/>
-</p>
+Add Vedic birth charts, planetary positions, daily Panchanga, and compatibility reports to Python apps using the VedAstro API.
 
 <p align="center">
-  <em>The most comprehensive Vedic astrology library for Python — 684 calculations, one line of code.</em>
+  <img src="docs/banner.png" alt="VedAstro - Vedic Astrology Engine for Python" width="100%"/>
 </p>
 
 <p align="center">
@@ -16,15 +14,14 @@
 
 ---
 
-### 🎯 Built for Real Apps
+### What you can calculate
 
-Perfect for:
-- 📱 **Horoscope mobile apps** - Get 200+ life predictions instantly
-- 💑 **Marriage matching services** - 16-factor Kuta compatibility analysis
-- 📅 **Daily panchanga widgets** - Tithi, Nakshatra, Yoga, Karana
-- 🔮 **AI astrology chatbots** - Natural language birth chart queries
-- 📊 **Astrological research** - Batch process thousands of charts
-- 🌟 **Numerology calculators** - Chaldean system with life aspect scores
+- **Birth charts** with planetary positions, houses, and divisional charts.
+- **Daily Panchanga** for a location, including tithi, nakshatra, yoga, and karana.
+- **Planetary transits and Vimshottari Dasa** timelines.
+- **Marriage compatibility** with a 16-factor Kuta report.
+- **Horoscope predictions** based on birth details.
+- **Chaldean numerology** with scores for different areas of life.
 
 ---
 
