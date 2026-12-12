@@ -81,6 +81,13 @@ class Calculate:
         return _AyanamsaScope(ayanamsa)
 
     @classmethod
+    def call(cls, endpoint, parameters=None):
+        """Call a public calculation with a dictionary of JSON parameters."""
+        if not isinstance(endpoint, str) or not endpoint.isascii() or not endpoint.isalnum():
+            raise ValueError("endpoint must be a calculation method name")
+        return cls._make_request(endpoint, dict(parameters or {}))
+
+    @classmethod
     def _make_request(cls, endpoint, params):
         url = f"{_API_ENDPOINT}/{endpoint}"
         if cls.api_key:
