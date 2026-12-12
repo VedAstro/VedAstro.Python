@@ -1,10 +1,13 @@
 from packaging import version
+import os
 import requests
 import subprocess
 import sys
 
 
 def check_for_update(package_name):
+    if os.environ.get("VEDASTRO_DISABLE_AUTO_UPDATE") == "1":
+        return
     try:
         from importlib.metadata import version as get_version
         installed_version = get_version(package_name)
